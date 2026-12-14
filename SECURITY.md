@@ -1,6 +1,6 @@
 # Security reporting and operational limits
 
-This is unaudited beta tooling. Do not include production keys or sensitive endpoint credentials in an issue. Use GitHub private vulnerability reporting where enabled, or contact `dev@hartiibiome.com` with a minimal description and no secrets.
+This is unaudited beta tooling. Do not include production keys or sensitive endpoint credentials in an issue. Report vulnerabilities privately through GitHub's "Report a vulnerability" button on the Security tab (a private security advisory), with a minimal description and no secrets.
 
 The selected RPC is a trust dependency: chain ID and response identity checks do not prove the node's honesty. Local state belongs to one trusted operating-system account. Filesystem compromise, deleted state, independent signers using the same account and inaccurate RPC data are outside the local reservation's authority.
 

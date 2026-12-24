@@ -110,7 +110,7 @@ Replay supports mined internal Quai account calls. It verifies captured block id
 - Default state: `~/.hartii-ops`, override with `--state`. Keep it private and durable. Restrict Windows folder permissions using your normal account policy; POSIX mode bits alone do not configure Windows ACLs.
 - State, approvals and signatures stay out of packages. State loss removes local reservation knowledge. Only one operator/process should own a wallet's state directory.
 - No custody, production key handling, mainnet contract deployment, source-verification service, managed hosting, billing or alert transport is included.
-- `quais` is pinned to the existing Hartii version `1.0.0-alpha.54`; the SDK remains an upstream dependency and its release status must be evaluated before a production pilot.
+- `quais` is pinned to `1.0.0-alpha.58` for this beta. Review the [upstream SDK tag](https://github.com/dominant-strategies/quais.js/tree/1.0.0-alpha.58) and verify network compatibility before a production pilot.
 - RPC errors omit arbitrary server text. JSON stdout stays parseable. Exit **0**: command succeeded; **1**: input/infrastructure/refusal; **2**: degraded health, replay revert, or uncertain submission. Inspect the result's `status` and `final` fields for transaction outcomes.
 
 ## CI and provenance

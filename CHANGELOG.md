@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Updated the core SDK to `quais` 1.0.0-alpha.58. Tests now compare the exact version in the manifest, lockfile, README and website.
 - Public website added in `site/` (one self-contained page, strict content security policy, no network requests).
 - Repository prepared for publication: private paths and business planning text removed from AGENTS.md and README.md; source guard allows `site/_headers` and `site/robots.txt`.
 
